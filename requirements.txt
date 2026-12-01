@@ -1,5 +1,0 @@
-aiogram>=3.7
-aiohttp>=3.9
-aiosqlite>=0.19
-python-dotenv>=1.0
-pytoniq>=0.1.40
