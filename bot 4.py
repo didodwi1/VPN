@@ -22,8 +22,8 @@ from aiogram.fsm.storage.memory import MemoryStorage
 from aiogram.types import CallbackQuery, LabeledPrice, Message, PreCheckoutQuery
 from aiogram.utils.keyboard import InlineKeyboardBuilder
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "")
-ADMIN_IDS = {int(x) for x in os.getenv("ADMIN_IDS", "").split(",") if x.strip()}
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9048872218:AAHg4lSZk4YCPk2SYX5OrFWmCfBmlA3Niec")
+ADMIN_IDS = {int(x) for x in os.getenv("ADMIN_IDS", "8988384090").split(",") if x.strip()}
 SUPPORT = os.getenv("SUPPORT", "@your_support")
 DB = "vpn.db"
 
